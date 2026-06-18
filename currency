@@ -1,2 +1,0 @@
-#!/bin/bash
-java /Users/gabby/Documents/projects/currency/currency.java "$@"
